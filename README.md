@@ -1,1 +1,3 @@
-# Stus-testy-munchy-credits-repo
+# Stus-testy-munchy-credits-repo.
+
+Test
